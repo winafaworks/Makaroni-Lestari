@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import OrderFab from "./components/OrderFab";
 import OrderReminderToast from "./components/OrderReminderToast";
+import SeoHead from "./components/SeoHead";
 
 // Pages
 import Home from "./pages/Home";
@@ -52,6 +53,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <SeoHead />
       <div className="min-h-screen flex flex-col bg-keju text-tua selection:bg-mentega selection:text-tua relative">
         <Header />
         <main className="flex-1 flex flex-col">

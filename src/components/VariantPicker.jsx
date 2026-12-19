@@ -60,7 +60,7 @@ export default function VariantPicker({ selectedId, onChange, error = null }) {
                   )}
                 </div>
                 <span className="text-xs text-karamel block mt-0.5 truncate">
-                  {item.sizes?.[0]?.label || "Kemasan 75 g"}
+                  {item.sizes?.[0]?.label || "Kemasan 90 g"}
                 </span>
               </div>
 

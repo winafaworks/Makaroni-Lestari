@@ -14,25 +14,25 @@ const ROUTE_SEO = {
     robots: DEFAULT_ROBOTS
   },
   "/produk": {
-    title: "Varian & Harga Makaroni Keju Lestari Purwokerto (75g)",
+    title: "Varian & Harga Makaroni Keju Lestari Purwokerto (90g)",
     description:
-      "Daftar lengkap 6 varian rasa Makaroni Keju Lestari Purwokerto kemasan 75g: Original Keju, Pedas Gurih, Balado, Jagung Bakar, Cokelat, dan Seledri.",
+      "Daftar lengkap 6 varian rasa Makaroni Keju Lestari Purwokerto kemasan 90g: Original Keju, Pedas Gurih, Balado, Jagung Bakar, Cokelat, dan Seledri.",
     canonical: `${SITE_URL}/produk`,
     breadcrumbName: "Varian & Harga",
     robots: DEFAULT_ROBOTS
   },
   "/kemasan-lainnya": {
-    title: "Kemasan Lainnya – Makaroni Keju Purwokerto 200g, Hampers & Curah",
+    title: "Kemasan Lainnya – Makaroni Keju Purwokerto 75g, Hampers & Curah",
     description:
-      "Pilihan kemasan Makaroni Purwokerto dari Makaroni Keju Lestari: kemasan 200g, goodie bag 700g, toples, hampers, bouquet wisuda, hingga curah 2kg & 5kg.",
+      "Pilihan kemasan Makaroni Purwokerto dari Makaroni Keju Lestari: kemasan 75g, goodie bag 700g, toples, hampers, bouquet wisuda, hingga curah 2kg & 5kg.",
     canonical: `${SITE_URL}/kemasan-lainnya`,
     breadcrumbName: "Kemasan Lainnya",
     robots: DEFAULT_ROBOTS
   },
   "/produk/kemasan-lainnya": {
-    title: "Kemasan Lainnya – Makaroni Keju Purwokerto 200g, Hampers & Curah",
+    title: "Kemasan Lainnya – Makaroni Keju Purwokerto 75g, Hampers & Curah",
     description:
-      "Pilihan kemasan Makaroni Purwokerto dari Makaroni Keju Lestari: kemasan 200g, goodie bag 700g, toples, hampers, bouquet wisuda, hingga curah 2kg & 5kg.",
+      "Pilihan kemasan Makaroni Purwokerto dari Makaroni Keju Lestari: kemasan 75g, goodie bag 700g, toples, hampers, bouquet wisuda, hingga curah 2kg & 5kg.",
     canonical: `${SITE_URL}/kemasan-lainnya`,
     breadcrumbName: "Kemasan Lainnya",
     robots: DEFAULT_ROBOTS

@@ -53,7 +53,7 @@ describe("WhatsApp Message Builder (buildOrderMessage & buildOrderLink)", () => 
     const order = {
       name: "Budi Santoso",
       variant: "Original Keju",
-      size: "75 g",
+      size: "90 g",
       qty: 2,
       phone: "0812 9876 5432",
       address: "Jl. Gatot Subroto No. 45\nPurwokerto Timur\nKode Pos 53114"
@@ -63,7 +63,7 @@ describe("WhatsApp Message Builder (buildOrderMessage & buildOrderLink)", () => 
     expect(message).toContain("Hallo Makaroni Keju Lestari, saya mau pesan Makaroni Keju.");
     expect(message).toContain("Nama: Budi Santoso");
     expect(message).toContain("Varian rasa: Original Keju");
-    expect(message).toContain("Ukuran: 75 g");
+    expect(message).toContain("Ukuran: 90 g");
     expect(message).toContain("Jumlah: 2");
     expect(message).toContain("No. telepon: 0812 9876 5432");
     expect(message).toContain("Alamat: Jl. Gatot Subroto No. 45\nPurwokerto Timur\nKode Pos 53114");

@@ -86,19 +86,19 @@ export default function OtherPackaging() {
       id: "250gram",
       isCarousel: true,
       carouselImages: carousel250gImages,
-      title: "Kemasan Pouch 200g - 250g",
+      title: "Kemasan 200g",
       price: "27k",
       priceLabel: "Harga:",
       badge: "Porsi Jumbo",
       badgeColor: "bg-tua text-mentega",
-      desc: "Kemasan pouch jumbo 200–250 gram dengan ziplock praktis. Porsi lebih puas, hemat, dan pas untuk stok camilan keluarga di rumah maupun suguhan santai.",
+      desc: "Kemasan 200 gram. Porsi lebih puas, hemat, dan pas untuk stok camilan keluarga di rumah maupun suguhan santai.",
       features: [
-        "Isi 200 - 250 gram (hampir 3x lipat kemasan reguler)",
+        "Isi 200 gram (hampir 3x lipat kemasan reguler)",
         "Kemasan ziplock tebal kedap udara menjaga kerenyahan",
         "Tersedia lengkap dalam 6 pilihan varian rasa favorit",
         "Lebih hemat dan praktis untuk stok camilan"
       ],
-      whatsappMsg: "Halo Lestari, saya tertarik dan ingin memesan Makaroni Keju Kemasan Pouch (27k)."
+      whatsappMsg: "Halo Lestari, saya tertarik dan ingin memesan Makaroni Keju Kemasan 200g (27k)."
     },
     {
       id: "goodybag",
@@ -222,7 +222,7 @@ export default function OtherPackaging() {
             Kemasan Lainnya
           </h1>
           <p className="text-sm sm:text-base text-karamel leading-relaxed">
-            Selain kemasan pouch reguler 90 gram, kami menghadirkan variasi pouch 200g/250g, goodie bag 700 gram, toples elegan, hampers hari raya, bouquet wisuda, hingga kemasan curah 2kg dan 5kg.
+            Selain kemasan pouch reguler 75 gram, kami menghadirkan variasi kemasan 200g, goodie bag 700 gram, toples elegan, hampers hari raya, bouquet wisuda, hingga kemasan curah 2kg dan 5kg.
           </p>
         </div>
 
@@ -307,20 +307,20 @@ export default function OtherPackaging() {
           ))}
         </div>
 
-        {/* Banner Navigasi ke Pouch Reguler 90g */}
+        {/* Banner Navigasi ke Pouch Reguler 75g */}
         <div className="p-8 rounded-sm bg-susu frame-kemasan text-center max-w-2xl mx-auto space-y-4">
           <h3 className="font-judul text-2xl text-tua">
-            Mencari Kemasan Pouch Reguler 90g?
+            Mencari Kemasan Pouch Reguler 75g?
           </h3>
           <p className="text-xs sm:text-sm text-karamel leading-relaxed">
-            Lihat 6 pilihan rasa makaroni keju otentik kemasan pouch praktis 90 gram (Original, Pedas Gurih, Balado, Jagung Bakar, Cokelat, dan Seledri).
+            Lihat 6 pilihan rasa makaroni keju otentik kemasan pouch praktis 75 gram (Original, Pedas Gurih, Balado, Jagung Bakar, Cokelat, dan Seledri).
           </p>
           <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
             <Link
               to="/produk"
               className="btn-press inline-flex items-center gap-2 px-6 py-3 rounded-full bg-tua text-susu font-bold text-sm hover:bg-karamel transition-colors shadow-xs"
             >
-              <span>Buka Katalog Pouch 90g</span>
+              <span>Buka Katalog Pouch 75g</span>
               <IconArrowRight className="w-4 h-4" />
             </Link>
             <Link

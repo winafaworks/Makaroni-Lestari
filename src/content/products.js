@@ -22,7 +22,7 @@ export const products = [
     description: "Varian legendaris dengan cita rasa keju gurih klasik. Renyah di setiap gigitan, tidak bikin serik, dan disukai semua usia.",
     sizes: [
       {
-        label: "90 g",
+        label: "75 g",
         price: "17k"
       }
     ]
@@ -37,7 +37,7 @@ export const products = [
     description: "Perpaduan gurihnya keju dan sensasi pedas cabai yang menggugah selera. Rasa pedasnya pas dan bikin nagih.",
     sizes: [
       {
-        label: "90 g",
+        label: "75 g",
         price: "17k"
       }
     ]
@@ -52,7 +52,7 @@ export const products = [
     description: "Bumbu balado merah manis pedas berpadu gurih renyahnya makaroni keju. Cocok untuk teman santai sore hari.",
     sizes: [
       {
-        label: "90 g",
+        label: "75 g",
         price: "17k"
       }
     ]
@@ -67,7 +67,7 @@ export const products = [
     description: "Aroma khas jagung bakar manis gurih yang menyatu dengan keju. Pilihan favorit anak-anak dan keluarga.",
     sizes: [
       {
-        label: "90 g",
+        label: "75 g",
         price: "17k"
       }
     ]
@@ -82,7 +82,7 @@ export const products = [
     description: "Sensasi unik makaroni renyah dibalut cokelat manis legit. Kombinasi manis gurih yang renyah dan nagih.",
     sizes: [
       {
-        label: "90 g",
+        label: "75 g",
         price: "17k"
       }
     ]
@@ -97,7 +97,7 @@ export const products = [
     description: "Sentuhan rempah daun seledri segar yang menambah keharuman dan kenikmatan gurih pada makaroni keju.",
     sizes: [
       {
-        label: "90 g",
+        label: "75 g",
         price: "17k"
       }
     ]
